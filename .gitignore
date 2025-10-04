@@ -1,0 +1,57 @@
+# ---- OS & Editor ----
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+.history/
+*.swp
+
+# ---- Node / Package Managers ----
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# ---- Hardhat build outputs ----
+artifacts/
+cache/
+
+# If you use zkSync plugin it may create a separate artifacts folder
+artifacts-zk/
+
+# ---- TypeChain (可再生的类型声明) ----
+typechain/
+typechain-types/
+
+# ---- Ignition (本地部署产物可忽略；线上网络可按需改为跟踪) ----
+ignition/deployments/*-31337/     # 本地链(31337)的部署记录
+ignition/deployments/localhost/   # 本地别名
+# 如果你希望把主网/测试网的部署记录纳入版本控制，请删除上面两行并有选择地跟踪对应网络目录
+
+# ---- OpenZeppelin Upgrades manifests ----
+.openzeppelin/unknown-*.json   # 本地/临时网络的清单不必跟踪
+# 提示：主网或测试网的 .openzeppelin/<network>.json 通常建议提交，便于升级追踪
+# 如需提交，请将整个 .openzeppelin/ 从忽略中移除，并只忽略 unknown-* 文件
+
+# ---- Coverage / Reports ----
+coverage/
+coverage.json
+.nyc_output/
+
+# ---- TypeScript ----
+*.tsbuildinfo
+
+# ---- Env / Secrets ----
+.env
+.env.*
+!.env.example   # 提交示例配置，避免泄露真实密钥
+
+# ---- Misc ----
+*.log
+*.log.*
+*.tmp
+*.bak
+
+# ---- OS-level metadata again (safety) ----
+*.DS_Store
